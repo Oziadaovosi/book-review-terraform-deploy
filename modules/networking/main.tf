@@ -12,6 +12,7 @@ resource "aws_vpc" "book-review-vpc" {
 
   tags = {
     Name = "${var.project}-vpc"
+    
   }
 }
 
